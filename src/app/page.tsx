@@ -1,7 +1,14 @@
 import React from "react";
+import Header from "./components/Header";
+import Main from "./components/Main";
 
 const Home = () => {
-  return <div>Home</div>;
+  return (
+    <div className="content">
+      <Header />
+      <Main />
+    </div>
+  );
 };
 
 export default Home;
